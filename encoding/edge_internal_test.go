@@ -83,7 +83,7 @@ func TestReaderAndCodecMalformedEdges(t *testing.T) {
 	if _, err := UnmarshalFloat(data, limits); err == nil {
 		t.Fatal("accepted invalid float rounding")
 	}
-	if invalidEncoding(nil) != gomath.ErrInvalidSyntax {
+	if invalidEncoding(nil) != gomath.ErrInvalidSyntax { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatal("nil encoding error mismatch")
 	}
 	encodeError := errors.New("encode")

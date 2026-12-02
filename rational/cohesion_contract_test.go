@@ -99,7 +99,7 @@ func assertRationalInputError(t *testing.T, err, want error, text string) {
 	for _, category := range []error{
 		gomath.ErrInvalidArgument, gomath.ErrInvalidSyntax, gomath.ErrLimitExceeded,
 	} {
-		if category != want && errors.Is(err, category) {
+		if category != want && errors.Is(err, category) { //nolint:errorlint // the test asserts exact error identity.
 			t.Fatalf("error %v unexpectedly matches %v", err, category)
 		}
 	}

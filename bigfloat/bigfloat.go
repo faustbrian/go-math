@@ -458,6 +458,8 @@ func roundingMode(mode gomath.RoundingMode) (big.RoundingMode, bool) {
 		return big.ToPositiveInf, true
 	case gomath.RoundFloor:
 		return big.ToNegativeInf, true
+	case gomath.RoundHalfDown:
+		fallthrough
 	default:
 		return 0, false
 	}

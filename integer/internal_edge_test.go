@@ -124,7 +124,7 @@ func TestInternalBoundaryBranches(t *testing.T) {
 	if _, err := nthRoot(cancelled, big.NewInt(1000), 3); err == nil {
 		t.Fatal("expected root cancellation")
 	}
-	if _, err := New(1000).Root(&cancelAfterValidation{}, 3, limits); err != context.Canceled {
+	if _, err := New(1000).Root(&cancelAfterValidation{}, 3, limits); err != context.Canceled { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatalf("root loop error = %v, want context.Canceled", err)
 	}
 	if root, err := nthRoot(context.Background(), big.NewInt(1<<20), 3); err != nil || root.Sign() < 0 {
@@ -133,7 +133,7 @@ func TestInternalBoundaryBranches(t *testing.T) {
 	if _, err := Random(context.Background(), bytes.NewReader([]byte{255, 1}), New(0), New(3), limits); err != nil {
 		t.Fatalf("rejection sampling: %v", err)
 	}
-	if _, err := Random(&cancelAfterValidation{}, bytes.NewReader([]byte{1}), New(0), New(3), limits); err != context.Canceled {
+	if _, err := Random(&cancelAfterValidation{}, bytes.NewReader([]byte{1}), New(0), New(3), limits); err != context.Canceled { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatalf("random loop error = %v, want context.Canceled", err)
 	}
 }

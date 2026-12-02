@@ -85,13 +85,13 @@ func TestContextPrecedesRandomArgumentsAndLimits(t *testing.T) {
 	canceled, cancel := context.WithCancel(context.Background())
 	cancel()
 	_, err = integer.Random(canceled, nil, integer.New(1), integer.Zero(), invalid)
-	if err != context.Canceled {
+	if err != context.Canceled { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatalf("Random(canceled) error = %v", err)
 	}
 	deadline, deadlineCancel := context.WithDeadline(context.Background(), time.Unix(1, 0))
 	defer deadlineCancel()
 	_, err = integer.Random(deadline, nil, integer.New(1), integer.Zero(), invalid)
-	if err != context.DeadlineExceeded {
+	if err != context.DeadlineExceeded { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatalf("Random(expired deadline) error = %v", err)
 	}
 }
@@ -162,12 +162,12 @@ func TestRandomSourceFailurePreservesSafeCauseTraversal(t *testing.T) {
 		t.Fatalf("error type %T does not expose multi-cause traversal", err)
 	}
 	first := multi.Unwrap()
-	if len(first) != 2 || first[0] != gomath.ErrRandomSource || !reflect.DeepEqual(first[1], cause) {
+	if len(first) != 2 || first[0] != gomath.ErrRandomSource || !reflect.DeepEqual(first[1], cause) { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatalf("Unwrap() = %#v", first)
 	}
 	first[0] = errors.New("mutated")
 	second := multi.Unwrap()
-	if len(second) != 2 || second[0] != gomath.ErrRandomSource {
+	if len(second) != 2 || second[0] != gomath.ErrRandomSource { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatalf("Unwrap() retained caller mutation: %#v", second)
 	}
 }
@@ -188,7 +188,7 @@ func TestRandomSourceFailureRetainsCauseOwnedInputCategory(t *testing.T) {
 		t.Fatalf("error type %T does not expose multi-cause traversal", err)
 	}
 	causes := multi.Unwrap()
-	if len(causes) != 2 || causes[0] != gomath.ErrRandomSource || causes[1] != gomath.ErrInvalidSyntax {
+	if len(causes) != 2 || causes[0] != gomath.ErrRandomSource || causes[1] != gomath.ErrInvalidSyntax { //nolint:errorlint // the test asserts exact error identity.
 		t.Fatalf("Unwrap() = %#v", causes)
 	}
 }
@@ -247,7 +247,7 @@ func assertIntegerInputError(t *testing.T, err, want error, text string) {
 	for _, category := range []error{
 		gomath.ErrInvalidArgument, gomath.ErrInvalidSyntax, gomath.ErrLimitExceeded,
 	} {
-		if category != want && errors.Is(err, category) {
+		if category != want && errors.Is(err, category) { //nolint:errorlint // the test asserts exact error identity.
 			t.Fatalf("error %v unexpectedly matches %v", err, category)
 		}
 	}

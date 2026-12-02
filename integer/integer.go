@@ -396,7 +396,7 @@ func Random(ctx context.Context, source io.Reader, minimum, maximum Integer, lim
 	cutoff := new(big.Int).Sub(space, new(big.Int).Mod(space, rangeSize))
 	buffer := make([]byte, byteCount)
 	for range limits.MaxRandomAttempts {
-		if err := ctx.Err(); err != nil {
+		if err := ctx.Err(); err != nil { //nolint:nilaway // validateContext at the top of Random rejected a nil ctx.
 			return Integer{}, err
 		}
 		if _, err := io.ReadFull(source, buffer); err != nil {

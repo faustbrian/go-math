@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Changed
+
+- Make rounding-mode switches list every value for the golib lint floor;
+  behavior is unchanged.
+
 ### Fixed
 
 - Compare decimal division ratios without truncating large coefficient-digit
