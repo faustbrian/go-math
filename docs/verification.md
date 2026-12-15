@@ -30,9 +30,13 @@ Mutation testing uses Gremlins v0.6.0 over every production package and requires
 both 100% test efficacy and 100% mutant coverage. Provenance checks verify every
 vendored vector checksum before the release gate proceeds.
 
-The maintained-peer lane evaluates 61 operand pairs. APD v3.2.3 contributes
+The maintained-peer lane checks go-math against peer results recorded in
+`decimal/testdata/maintained_peers.json`. The non-releasable
+`benchmarks/comparison` module recomputes every recorded result with the live
+APD and Shopspring libraries and fails when they differ, so go-math consumers
+do not inherit either library. It evaluates 61 operand pairs. APD v3.2.3 contributes
 305 value-and-shared-condition comparisons across add, subtract, multiply,
-divide, and quantize. shopspring/decimal v1.4.0 contributes 183 exact-value
+divide, and quantize. shopspring/decimal v1.6.0 contributes 183 exact-value
 comparisons across add, subtract, and multiply. The resulting 488 comparisons
 do not cover parsing grammar, non-finite values, signed zero, exponent edge
 conditions, traps, serialization, defensive limits, cancellation, or corpus

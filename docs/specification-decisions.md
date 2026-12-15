@@ -724,7 +724,7 @@ Authoritative URL: <https://speleotrove.com/decimal/decarith.html>
     "Treat majority peer behavior as normative",
     "Compare a pinned overlapping semantic slice and classify disagreements without voting"
   ],
-  "peer_behavior": "APD v3.2.3 overlaps context add, subtract, multiply, divide, quantize, and shared Rounded and Inexact conditions; shopspring/decimal v1.4.0 overlaps exact add, subtract, and multiply.",
+  "peer_behavior": "APD v3.2.3 overlaps context add, subtract, multiply, divide, quantize, and shared Rounded and Inexact conditions; shopspring/decimal v1.6.0 overlaps exact add, subtract, and multiply.",
   "selected_behavior": "TestDecimalDifferentialAgainstAPDAndShopspring checks 61 operand pairs, 305 APD value-and-shared-condition comparisons, and 183 shopspring exact-value comparisons, for 488 maintained-peer comparisons; parsing grammar, non-finite values, signed zero, overflow, underflow, subnormal, clamped behavior, traps, error categories, serialization, defensive limits, cancellation, and corpus skip classification remain explicit gaps; disagreements are classified rather than decided by majority vote.",
   "rationale": "Pinned overlapping peers provide independent defect evidence while explicit gaps prevent comparison counts from becoming a conformance claim.",
   "security_consequences": "Peer agreement cannot weaken defensive limits or introduce peer-specific permissive parsing.",
@@ -755,7 +755,7 @@ Authoritative URL: <https://speleotrove.com/decimal/decarith.html>
     "specification/README.md",
     "docs/verification.md"
   ],
-  "upstream_status": "The peer versions are pinned test-only dependencies in go.mod; no upstream disagreement is currently recorded.",
+  "upstream_status": "The peer versions are pinned in the non-releasable benchmarks/comparison module, which recomputes the recorded peer results in decimal/testdata/maintained_peers.json; no upstream disagreement is currently recorded.",
   "reconsider_when": "A peer version, compared operation, condition mapping, operand corpus, disagreement, or explicit gap changes."
 }
 ```

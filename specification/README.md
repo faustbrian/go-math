@@ -54,7 +54,7 @@ all five authorities and exact content checks.
 | MATH-DEC-008 | Two pinned archives, LF normalization, 3,547 executed vectors, and 1,542 classified skips | six executed operation files and exact harness accounting | official fixture agreement |
 | MATH-DEC-009 | Explicit resource limits, fixed safe diagnostics, random-source cause traversal, and synchronous cancellation | resource, hostile operand, allocation, cause, cancellation, and fuzz tests | defensive package policy |
 | MATH-DEC-010 | Canonical text, JSON strings, and versioned deterministic binary frames with distinct syntax and size rejection | text, JSON, binary, and decoder fuzz tests | package wire policy; peer gap |
-| MATH-DEC-011 | 488 maintained-peer comparisons with explicit gaps | `TestDecimalDifferentialAgainstAPDAndShopspring` and `maintained-peers.json` | maintained peer agreement on the recorded overlap |
+| MATH-DEC-011 | 488 maintained-peer comparisons with explicit gaps | `TestDecimalDifferentialAgainstAPDAndShopspring` over recorded peer results, which `benchmarks/comparison` recomputes with live APD and Shopspring, and `maintained-peers.json` | maintained peer agreement on the recorded overlap |
 
 The GDA harness executes these exact records:
 

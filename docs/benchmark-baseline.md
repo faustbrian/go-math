@@ -16,5 +16,6 @@ ceilings are enforced by `TestRepresentativeAllocationBudgets`.
 
 The benchmark suite also measures bounded integer powers and roots, decimal
 division and formatting, and equivalent `math/big`, `apd`, and
-`shopspring/decimal` operations. Functional resource caps are tested separately
+`shopspring/decimal` operations; the latter two run in the
+`benchmarks/comparison` module. Functional resource caps are tested separately
 so a timing fluctuation cannot turn a safe rejection into an unreliable timeout.

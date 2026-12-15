@@ -13,7 +13,7 @@
     },
     {
       "module": "github.com/shopspring/decimal",
-      "version": "v1.4.0",
+      "version": "v1.6.0",
       "operations": ["exact add", "exact subtract", "exact multiply"],
       "comparisons": 183,
       "result_contract": ["exact numeric value"]
