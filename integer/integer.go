@@ -375,6 +375,11 @@ func LCM(ctx context.Context, left, right Integer, limits gomath.Limits) (Intege
 // exact caller cause for errors.Is/errors.As; the outer message never formats
 // that cause.
 func Random(ctx context.Context, source io.Reader, minimum, maximum Integer, limits gomath.Limits) (Integer, error) {
+	// validateContext also rejects nil; repeating the check here lets nil
+	// analysis see that the sampling loop never calls a nil ctx.
+	if ctx == nil {
+		return Integer{}, fmt.Errorf("%w: nil context", gomath.ErrInvalidArgument)
+	}
 	if err := validateContext(ctx, limits); err != nil {
 		return Integer{}, err
 	}

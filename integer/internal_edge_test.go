@@ -3,7 +3,10 @@ package integer
 import (
 	"bytes"
 	"context"
+	"errors"
+	"fmt"
 	"math/big"
+	"reflect"
 	"runtime"
 	"testing"
 	"time"
@@ -124,7 +127,7 @@ func TestInternalBoundaryBranches(t *testing.T) {
 	if _, err := nthRoot(cancelled, big.NewInt(1000), 3); err == nil {
 		t.Fatal("expected root cancellation")
 	}
-	if _, err := New(1000).Root(&cancelAfterValidation{}, 3, limits); err != context.Canceled {
+	if _, err := New(1000).Root(&cancelAfterValidation{}, 3, limits); !exactly(err, context.Canceled) {
 		t.Fatalf("root loop error = %v, want context.Canceled", err)
 	}
 	if root, err := nthRoot(context.Background(), big.NewInt(1<<20), 3); err != nil || root.Sign() < 0 {
@@ -133,7 +136,7 @@ func TestInternalBoundaryBranches(t *testing.T) {
 	if _, err := Random(context.Background(), bytes.NewReader([]byte{255, 1}), New(0), New(3), limits); err != nil {
 		t.Fatalf("rejection sampling: %v", err)
 	}
-	if _, err := Random(&cancelAfterValidation{}, bytes.NewReader([]byte{1}), New(0), New(3), limits); err != context.Canceled {
+	if _, err := Random(&cancelAfterValidation{}, bytes.NewReader([]byte{1}), New(0), New(3), limits); !exactly(err, context.Canceled) {
 		t.Fatalf("random loop error = %v, want context.Canceled", err)
 	}
 }
@@ -149,6 +152,33 @@ func TestDigitValueBoundaries(t *testing.T) {
 	for input, want := range tests {
 		if got := digitValue(input); got != want {
 			t.Errorf("digitValue(%q) = %d, want %d", input, got, want)
+		}
+	}
+}
+
+// exactly reports whether err is target itself rather than a wrapper or join
+// of it: errors.Is must hold without unwrapping, so err has target's dynamic
+// type, no single-error Unwrap and the same text. errors.Unwrap alone does not
+// see a join, so the type check is what rejects errors.Join(target).
+func exactly(err, target error) bool {
+	return err != nil && reflect.TypeOf(err) == reflect.TypeOf(target) &&
+		errors.Unwrap(err) == nil && err.Error() == target.Error() && errors.Is(err, target)
+}
+
+func TestExactlyRejectsWrappedAndJoinedSentinels(t *testing.T) {
+	t.Parallel()
+
+	if !exactly(context.Canceled, context.Canceled) {
+		t.Fatal("exactly rejected the sentinel itself")
+	}
+	for name, err := range map[string]error{
+		"join":       errors.Join(context.Canceled),
+		"wrap":       fmt.Errorf("wrapped: %w", context.Canceled),
+		"look-alike": errors.New(context.Canceled.Error()),
+		"nil":        nil,
+	} {
+		if exactly(err, context.Canceled) {
+			t.Fatalf("exactly accepted %s %v", name, err)
 		}
 	}
 }

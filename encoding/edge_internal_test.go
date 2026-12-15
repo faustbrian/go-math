@@ -1,9 +1,12 @@
 package encoding
 
 import (
+	"context"
 	"encoding/binary"
 	"errors"
+	"fmt"
 	"math/big"
+	"reflect"
 	"testing"
 
 	gomath "github.com/faustbrian/go-math"
@@ -83,7 +86,7 @@ func TestReaderAndCodecMalformedEdges(t *testing.T) {
 	if _, err := UnmarshalFloat(data, limits); err == nil {
 		t.Fatal("accepted invalid float rounding")
 	}
-	if invalidEncoding(nil) != gomath.ErrInvalidSyntax {
+	if !exactly(invalidEncoding(nil), gomath.ErrInvalidSyntax) {
 		t.Fatal("nil encoding error mismatch")
 	}
 	encodeError := errors.New("encode")
@@ -92,5 +95,32 @@ func TestReaderAndCodecMalformedEdges(t *testing.T) {
 	}
 	if _, err := marshalFloat(result.Value, func(*big.Float) ([]byte, error) { return nil, nil }); err == nil {
 		t.Fatal("expected nil float payload error")
+	}
+}
+
+// exactly reports whether err is target itself rather than a wrapper or join
+// of it: errors.Is must hold without unwrapping, so err has target's dynamic
+// type, no single-error Unwrap and the same text. errors.Unwrap alone does not
+// see a join, so the type check is what rejects errors.Join(target).
+func exactly(err, target error) bool {
+	return err != nil && reflect.TypeOf(err) == reflect.TypeOf(target) &&
+		errors.Unwrap(err) == nil && err.Error() == target.Error() && errors.Is(err, target)
+}
+
+func TestExactlyRejectsWrappedAndJoinedSentinels(t *testing.T) {
+	t.Parallel()
+
+	if !exactly(context.Canceled, context.Canceled) {
+		t.Fatal("exactly rejected the sentinel itself")
+	}
+	for name, err := range map[string]error{
+		"join":       errors.Join(context.Canceled),
+		"wrap":       fmt.Errorf("wrapped: %w", context.Canceled),
+		"look-alike": errors.New(context.Canceled.Error()),
+		"nil":        nil,
+	} {
+		if exactly(err, context.Canceled) {
+			t.Fatalf("exactly accepted %s %v", name, err)
+		}
 	}
 }

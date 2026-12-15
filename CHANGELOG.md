@@ -10,6 +10,9 @@
 
 ### Fixed
 
+- Name every rounding mode in the rounding switches, so half-down is
+  rejected for binary floats by an explicit case and a new mode fails lint
+  instead of silently taking a default branch. Results are unchanged.
 - Compare decimal division ratios without truncating large coefficient-digit
   differences or allocating exponent-sized powers of ten, preserving existing
   caller-selected limits and rounding semantics.
