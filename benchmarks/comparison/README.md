@@ -13,13 +13,19 @@ It holds two kinds of comparison:
   in [`decimal/testdata/maintained_peers.json`](../../decimal/testdata/maintained_peers.json)
   and fails when the live libraries disagree. The root module's
   `TestDecimalDifferentialAgainstAPDAndShopspring` checks go-math against that
-  file. After a peer upgrade, review the change and regenerate it with
-  `go test ./benchmarks/comparison/... -run TestMaintainedPeerResults -update-peers`.
+  file.
 
-From the repository root, `go.work` builds this module against the local
-go-math source. Run with:
+`make check`, `make ci` and the shared CI workflow run every module with
+`GOWORK=off`. There this module builds against the go-math release named in
+its `go.mod`; it checks the peers, not the checkout's go-math code. The root
+module's differential test compares the checkout with the recorded results on
+every run. After a peer upgrade, review the change and regenerate the recorded
+results from the repository root:
 
 ```sh
-go test ./benchmarks/comparison/...
+(cd benchmarks/comparison && GOWORK=off go test . -run TestMaintainedPeerResults -update-peers)
 go test -run '^$' -bench . -benchmem ./benchmarks/comparison/...
 ```
+
+The benchmark command uses the repository's `go.work`, so the go-math case
+measures the checked-out code.

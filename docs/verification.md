@@ -36,7 +36,7 @@ The maintained-peer lane checks go-math against peer results recorded in
 APD and Shopspring libraries and fails when they differ, so go-math consumers
 do not inherit either library. It evaluates 61 operand pairs. APD v3.2.3 contributes
 305 value-and-shared-condition comparisons across add, subtract, multiply,
-divide, and quantize. shopspring/decimal v1.4.0 contributes 183 exact-value
+divide, and quantize. shopspring/decimal v1.6.0 contributes 183 exact-value
 comparisons across add, subtract, and multiply. The resulting 488 comparisons
 do not cover parsing grammar, non-finite values, signed zero, exponent edge
 conditions, traps, serialization, defensive limits, cancellation, or corpus

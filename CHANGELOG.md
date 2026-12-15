@@ -10,7 +10,10 @@
   with the live libraries.
   The go-math module no longer requires `github.com/cockroachdb/apd/v3` or
   `github.com/shopspring/decimal`, so consumers no longer get them in their
-  module graph. No import path or API changes.
+  module graph. No import path or API changes. The maintained-peer decision
+  now records where the peers are pinned and the Shopspring version, v1.6.0,
+  that the comparisons use:
+  - MATH-DEC-011 sha256:cadc06f7e3f368177fac11c796740d667e5725ac4ec72d3968914e4eca821b47
 
 ### Fixed
 
