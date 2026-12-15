@@ -13,8 +13,6 @@
 - Name every rounding mode in the rounding switches, so half-down is
   rejected for binary floats by an explicit case and a new mode fails lint
   instead of silently taking a default branch. Results are unchanged.
-- `integer.Random` checks for a nil context before its sampling loop, so
-  nil analysis can prove the loop never calls a nil context.
 - Compare decimal division ratios without truncating large coefficient-digit
   differences or allocating exponent-sized powers of ten, preserving existing
   caller-selected limits and rounding semantics.
