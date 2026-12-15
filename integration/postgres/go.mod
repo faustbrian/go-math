@@ -14,3 +14,7 @@ require (
 	golang.org/x/sync v0.22.0 // indirect
 	golang.org/x/text v0.41.0 // indirect
 )
+
+// This non-releasable test module checks the go-math revision beside it, not
+// a published release; the root module's consumers never read this file.
+replace github.com/faustbrian/go-math => ../..
