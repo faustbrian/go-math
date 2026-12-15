@@ -234,6 +234,9 @@ func validFloatRounding(mode gomath.RoundingMode) bool {
 	case gomath.RoundHalfEven, gomath.RoundHalfUp, gomath.RoundDown,
 		gomath.RoundUp, gomath.RoundCeiling, gomath.RoundFloor:
 		return true
+	case gomath.RoundHalfDown:
+		// Binary floats cannot represent half-down rounding; see bigfloat.
+		return false
 	default:
 		return false
 	}

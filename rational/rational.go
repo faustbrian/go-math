@@ -461,6 +461,8 @@ func shouldIncrement(quotient, remainder, denominator *big.Int, sign int, mode g
 		return sign > 0
 	case gomath.RoundFloor:
 		return sign < 0
+	case gomath.RoundHalfEven, gomath.RoundHalfUp, gomath.RoundHalfDown:
+		// Half modes compare the remainder with half the denominator below.
 	}
 	comparison := new(big.Int).Lsh(new(big.Int).Set(remainder), 1).Cmp(denominator)
 	if comparison > 0 {

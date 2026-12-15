@@ -3,6 +3,7 @@ package integer_test
 import (
 	"context"
 	"errors"
+	"fmt"
 	"reflect"
 	"strings"
 	"testing"
@@ -85,13 +86,13 @@ func TestContextPrecedesRandomArgumentsAndLimits(t *testing.T) {
 	canceled, cancel := context.WithCancel(context.Background())
 	cancel()
 	_, err = integer.Random(canceled, nil, integer.New(1), integer.Zero(), invalid)
-	if err != context.Canceled {
+	if !exactly(err, context.Canceled) {
 		t.Fatalf("Random(canceled) error = %v", err)
 	}
 	deadline, deadlineCancel := context.WithDeadline(context.Background(), time.Unix(1, 0))
 	defer deadlineCancel()
 	_, err = integer.Random(deadline, nil, integer.New(1), integer.Zero(), invalid)
-	if err != context.DeadlineExceeded {
+	if !exactly(err, context.DeadlineExceeded) {
 		t.Fatalf("Random(expired deadline) error = %v", err)
 	}
 }
@@ -162,12 +163,12 @@ func TestRandomSourceFailurePreservesSafeCauseTraversal(t *testing.T) {
 		t.Fatalf("error type %T does not expose multi-cause traversal", err)
 	}
 	first := multi.Unwrap()
-	if len(first) != 2 || first[0] != gomath.ErrRandomSource || !reflect.DeepEqual(first[1], cause) {
+	if len(first) != 2 || !exactly(first[0], gomath.ErrRandomSource) || !reflect.DeepEqual(first[1], cause) {
 		t.Fatalf("Unwrap() = %#v", first)
 	}
 	first[0] = errors.New("mutated")
 	second := multi.Unwrap()
-	if len(second) != 2 || second[0] != gomath.ErrRandomSource {
+	if len(second) != 2 || !exactly(second[0], gomath.ErrRandomSource) {
 		t.Fatalf("Unwrap() retained caller mutation: %#v", second)
 	}
 }
@@ -188,7 +189,7 @@ func TestRandomSourceFailureRetainsCauseOwnedInputCategory(t *testing.T) {
 		t.Fatalf("error type %T does not expose multi-cause traversal", err)
 	}
 	causes := multi.Unwrap()
-	if len(causes) != 2 || causes[0] != gomath.ErrRandomSource || causes[1] != gomath.ErrInvalidSyntax {
+	if len(causes) != 2 || !exactly(causes[0], gomath.ErrRandomSource) || !exactly(causes[1], gomath.ErrInvalidSyntax) {
 		t.Fatalf("Unwrap() = %#v", causes)
 	}
 }
@@ -247,8 +248,35 @@ func assertIntegerInputError(t *testing.T, err, want error, text string) {
 	for _, category := range []error{
 		gomath.ErrInvalidArgument, gomath.ErrInvalidSyntax, gomath.ErrLimitExceeded,
 	} {
-		if category != want && errors.Is(err, category) {
+		if !errors.Is(want, category) && errors.Is(err, category) {
 			t.Fatalf("error %v unexpectedly matches %v", err, category)
+		}
+	}
+}
+
+// exactly reports whether err is target itself rather than a wrapper or join
+// of it: errors.Is must hold without unwrapping, so err has target's dynamic
+// type, no single-error Unwrap and the same text. errors.Unwrap alone does not
+// see a join, so the type check is what rejects errors.Join(target).
+func exactly(err, target error) bool {
+	return err != nil && reflect.TypeOf(err) == reflect.TypeOf(target) &&
+		errors.Unwrap(err) == nil && err.Error() == target.Error() && errors.Is(err, target)
+}
+
+func TestExactlyRejectsWrappedAndJoinedSentinels(t *testing.T) {
+	t.Parallel()
+
+	if !exactly(context.Canceled, context.Canceled) {
+		t.Fatal("exactly rejected the sentinel itself")
+	}
+	for name, err := range map[string]error{
+		"join":       errors.Join(context.Canceled),
+		"wrap":       fmt.Errorf("wrapped: %w", context.Canceled),
+		"look-alike": errors.New(context.Canceled.Error()),
+		"nil":        nil,
+	} {
+		if exactly(err, context.Canceled) {
+			t.Fatalf("exactly accepted %s %v", name, err)
 		}
 	}
 }

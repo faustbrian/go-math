@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added
+
+- Add the non-releasable `integration/postgres` test module, which
+  round-trips `numeric(20,6)` through pgx native and `database/sql` against
+  go-math v1.3.0 when `GOMATH_TEST_DATABASE_URL` is set.
+
 ### Changed
 
 - Move the APD and Shopspring comparison benchmarks into the non-releasable
@@ -17,6 +23,9 @@
 
 ### Fixed
 
+- Name every rounding mode in the rounding switches, so half-down is
+  rejected for binary floats by an explicit case and a new mode fails lint
+  instead of silently taking a default branch. Results are unchanged.
 - Compare decimal division ratios without truncating large coefficient-digit
   differences or allocating exponent-sized powers of ten, preserving existing
   caller-selected limits and rounding semantics.
