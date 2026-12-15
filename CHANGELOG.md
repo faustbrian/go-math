@@ -2,14 +2,6 @@
 
 ## Unreleased
 
-## 1.3.1 - 2026-12-15
-
-### Added
-
-- Add the non-releasable `integration/postgres` test module, which
-  round-trips `numeric(20,6)` through pgx native and `database/sql` against
-  go-math v1.3.0 when `GOMATH_TEST_DATABASE_URL` is set.
-
 ### Changed
 
 - Move the APD and Shopspring comparison benchmarks into the non-releasable
@@ -22,6 +14,14 @@
   now records where the peers are pinned and the Shopspring version, v1.6.0,
   that the comparisons use:
   - MATH-DEC-011 sha256:cadc06f7e3f368177fac11c796740d667e5725ac4ec72d3968914e4eca821b47
+
+## 1.3.1 - 2026-12-15
+
+### Added
+
+- Add the non-releasable `integration/postgres` test module, which
+  round-trips `numeric(20,6)` through pgx native and `database/sql` against
+  go-math v1.3.0 when `GOMATH_TEST_DATABASE_URL` is set.
 
 ### Fixed
 
