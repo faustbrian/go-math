@@ -83,7 +83,7 @@ func TestReaderAndCodecMalformedEdges(t *testing.T) {
 	if _, err := UnmarshalFloat(data, limits); err == nil {
 		t.Fatal("accepted invalid float rounding")
 	}
-	if invalidEncoding(nil) != gomath.ErrInvalidSyntax {
+	if !exactly(invalidEncoding(nil), gomath.ErrInvalidSyntax) {
 		t.Fatal("nil encoding error mismatch")
 	}
 	encodeError := errors.New("encode")
@@ -93,4 +93,10 @@ func TestReaderAndCodecMalformedEdges(t *testing.T) {
 	if _, err := marshalFloat(result.Value, func(*big.Float) ([]byte, error) { return nil, nil }); err == nil {
 		t.Fatal("expected nil float payload error")
 	}
+}
+
+// exactly reports whether err is target itself rather than a wrapper or join
+// of it, so contracts that promise an unwrapped sentinel stay exact.
+func exactly(err, target error) bool {
+	return errors.Is(err, target) && errors.Unwrap(err) == nil && err.Error() == target.Error()
 }

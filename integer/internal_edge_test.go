@@ -3,6 +3,7 @@ package integer
 import (
 	"bytes"
 	"context"
+	"errors"
 	"math/big"
 	"runtime"
 	"testing"
@@ -124,7 +125,7 @@ func TestInternalBoundaryBranches(t *testing.T) {
 	if _, err := nthRoot(cancelled, big.NewInt(1000), 3); err == nil {
 		t.Fatal("expected root cancellation")
 	}
-	if _, err := New(1000).Root(&cancelAfterValidation{}, 3, limits); err != context.Canceled {
+	if _, err := New(1000).Root(&cancelAfterValidation{}, 3, limits); !exactly(err, context.Canceled) {
 		t.Fatalf("root loop error = %v, want context.Canceled", err)
 	}
 	if root, err := nthRoot(context.Background(), big.NewInt(1<<20), 3); err != nil || root.Sign() < 0 {
@@ -133,7 +134,7 @@ func TestInternalBoundaryBranches(t *testing.T) {
 	if _, err := Random(context.Background(), bytes.NewReader([]byte{255, 1}), New(0), New(3), limits); err != nil {
 		t.Fatalf("rejection sampling: %v", err)
 	}
-	if _, err := Random(&cancelAfterValidation{}, bytes.NewReader([]byte{1}), New(0), New(3), limits); err != context.Canceled {
+	if _, err := Random(&cancelAfterValidation{}, bytes.NewReader([]byte{1}), New(0), New(3), limits); !exactly(err, context.Canceled) {
 		t.Fatalf("random loop error = %v, want context.Canceled", err)
 	}
 }
@@ -151,4 +152,10 @@ func TestDigitValueBoundaries(t *testing.T) {
 			t.Errorf("digitValue(%q) = %d, want %d", input, got, want)
 		}
 	}
+}
+
+// exactly reports whether err is target itself rather than a wrapper or join
+// of it, so contracts that promise an unwrapped sentinel stay exact.
+func exactly(err, target error) bool {
+	return errors.Is(err, target) && errors.Unwrap(err) == nil && err.Error() == target.Error()
 }

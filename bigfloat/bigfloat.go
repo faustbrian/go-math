@@ -458,6 +458,9 @@ func roundingMode(mode gomath.RoundingMode) (big.RoundingMode, bool) {
 		return big.ToPositiveInf, true
 	case gomath.RoundFloor:
 		return big.ToNegativeInf, true
+	case gomath.RoundHalfDown:
+		// math/big has no half-down mode, so binary floats reject it.
+		return 0, false
 	default:
 		return 0, false
 	}

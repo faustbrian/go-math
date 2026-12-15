@@ -195,7 +195,7 @@ func assertBinaryInputError(t *testing.T, err, want error, text string) {
 	for _, category := range []error{
 		gomath.ErrInvalidArgument, gomath.ErrInvalidSyntax, gomath.ErrLimitExceeded,
 	} {
-		if category != want && errors.Is(err, category) {
+		if !errors.Is(want, category) && errors.Is(err, category) {
 			t.Fatalf("error %v unexpectedly matches %v", err, category)
 		}
 	}

@@ -1006,6 +1006,8 @@ func roundCoefficient(coefficient *big.Int, drop uint32, mode RoundingMode) (*bi
 				result.SetInt64(int64(max(sign, 0)))
 			case Floor:
 				result.SetInt64(int64(min(sign, 0)))
+			case Down, HalfEven, HalfUp, HalfDown:
+				// A remainder strictly below half rounds to zero.
 			}
 		}
 		return result, conditions
@@ -1038,6 +1040,8 @@ func shouldIncrement(quotient, remainder, divisor *big.Int, sign int, mode Round
 		return sign > 0
 	case Floor:
 		return sign < 0
+	case HalfEven, HalfUp, HalfDown:
+		// Half modes compare the remainder with half the divisor below.
 	}
 	comparison := new(big.Int).Lsh(new(big.Int).Set(remainder), 1).Cmp(divisor)
 	if comparison > 0 {
