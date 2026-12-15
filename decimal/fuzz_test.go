@@ -115,3 +115,44 @@ func FuzzJSONDecoding(f *testing.F) {
 		}
 	})
 }
+
+// FuzzSQLScan sends arbitrary driver text through Scan as string and []byte.
+// Both must agree with Parse; failures must leave the receiver unchanged and
+// accepted values must survive a Value/Scan round trip with their
+// representation.
+func FuzzSQLScan(f *testing.F) {
+	for _, seed := range []string{
+		"0", "0.000000", "-12345678901234.567890", "1.500000", "NaN", "Infinity",
+		"-Infinity", "1e5", " 1", "", "\x00", "00.1",
+	} {
+		f.Add(seed)
+	}
+	f.Fuzz(func(t *testing.T, input string) {
+		original := decimal.MustParse("123.45")
+		parsed, parseErr := decimal.Parse(input)
+		for _, src := range []any{input, []byte(input)} {
+			scanned := original
+			err := scanned.Scan(src)
+			if (err == nil) != (parseErr == nil) {
+				t.Fatalf("Scan(%T) error = %v, Parse error = %v", src, err, parseErr)
+			}
+			if err != nil {
+				if !scanned.SameRepresentation(original) {
+					t.Fatalf("failed Scan(%T) mutated the receiver to %s: %v", src, scanned, err)
+				}
+				continue
+			}
+			if !scanned.SameRepresentation(parsed) {
+				t.Fatalf("Scan(%T) = %s, Parse = %s", src, scanned, parsed)
+			}
+			value, err := scanned.Value()
+			if err != nil {
+				t.Fatalf("Value() error = %v", err)
+			}
+			var roundTrip decimal.Decimal
+			if err := roundTrip.Scan(value); err != nil || !roundTrip.Equal(scanned) {
+				t.Fatalf("Value/Scan round trip changed %s: %v", scanned, err)
+			}
+		}
+	})
+}

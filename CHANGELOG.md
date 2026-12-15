@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+### Added
+
+- Add `driver.Valuer` and `sql.Scanner` to `decimal.Decimal`, so values bind to
+  and scan from SQL `numeric` and `decimal` columns in exact text form through
+  `database/sql` and pgx. `Scan` applies `Parse`'s strict grammar under
+  `DefaultLimits` to driver text and also accepts `int64`; `decimal.SQLScanner`
+  applies caller-selected limits. SQL NULL, `float64`, NaN and infinities are
+  rejected; nullable columns scan into `sql.Null[decimal.Decimal]`.
+- Bound `[]byte` scan sources by the parser's raw-byte limit before they are
+  copied.
+- Revise the governed serialization decision for SQL value binding and
+  scanning:
+  - MATH-DEC-010 sha256:e2be4bee47986768a4bdcc724969264b0bc1547155be73955d5e35b448973b34
+
 ### Fixed
 
 - Compare decimal division ratios without truncating large coefficient-digit
