@@ -7,6 +7,7 @@ import (
 	"errors"
 	"io"
 	"math/big"
+	"runtime"
 	"strings"
 	"testing"
 	"time"
@@ -258,4 +259,41 @@ func (r *echoRows) Next(dest []driver.Value) error {
 	r.done = true
 	dest[0] = r.value
 	return nil
+}
+
+// TestScanBoundsByteSourcesBeforeCopying runs without t.Parallel so the heap
+// counters see only its own allocations.
+func TestScanBoundsByteSourcesBeforeCopying(t *testing.T) {
+	limits := gomath.DefaultLimits()
+	limits.MaxInputDigits = 20
+	// One byte over the 2*MaxInputDigits+64 raw bound that Parse applies.
+	oversized := []byte(strings.Repeat("1", 2*20+64+1))
+	target := decimal.MustParse("7.25")
+	if err := (&decimal.SQLScanner{Target: &target, Limits: limits}).Scan(oversized); !errors.Is(err, decimal.ErrLimit) {
+		t.Fatalf("Scan(oversized bytes) error = %v, want ErrLimit", err)
+	}
+	if !target.SameRepresentation(decimal.MustParse("7.25")) {
+		t.Fatalf("failed Scan() changed the target to %s", target)
+	}
+	if err := (&decimal.SQLScanner{Target: &target}).Scan([]byte("1")); !errors.Is(err, gomath.ErrInvalidArgument) {
+		t.Fatalf("Scan(bytes, zero limits) error = %v, want ErrInvalidArgument", err)
+	}
+
+	huge := make([]byte, 8<<20)
+	for index := range huge {
+		huge[index] = '9'
+	}
+	var value decimal.Decimal
+	var before, after runtime.MemStats
+	runtime.GC()
+	runtime.ReadMemStats(&before)
+	for range 8 {
+		if err := value.Scan(huge); !errors.Is(err, decimal.ErrLimit) {
+			t.Fatalf("Scan(8 MiB bytes) error = %v, want ErrLimit", err)
+		}
+	}
+	runtime.ReadMemStats(&after)
+	if allocated := after.TotalAlloc - before.TotalAlloc; allocated > 1<<20 {
+		t.Fatalf("rejecting 8 MiB byte sources allocated %d bytes, want no copy", allocated)
+	}
 }

@@ -64,6 +64,14 @@ func scanSQL(target *Decimal, src any, limits gomath.Limits) error {
 	case string:
 		value, err = ParseWithOptions(source, ParseOptions{Limits: limits})
 	case []byte:
+		// Apply ParseWithOptions' raw-byte bound before copying the driver's
+		// buffer into a string, so an oversized value is not duplicated first.
+		if err = limits.Validate(); err != nil {
+			return err
+		}
+		if len(source) > saturatedTwicePlus(limits.MaxInputDigits, 64) {
+			return fmt.Errorf("%w: decimal input bytes", gomath.ErrLimitExceeded)
+		}
 		value, err = ParseWithOptions(string(source), ParseOptions{Limits: limits})
 	case int64:
 		value, err = FromBig(big.NewInt(source), 0, limits)

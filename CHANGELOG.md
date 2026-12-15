@@ -10,6 +10,13 @@
   `DefaultLimits` to driver text and also accepts `int64`; `decimal.SQLScanner`
   applies caller-selected limits. SQL NULL, `float64`, NaN and infinities are
   rejected; nullable columns scan into `sql.Null[decimal.Decimal]`.
+- Add the non-releasable `integration/postgres` test module, which
+  round-trips `numeric(20,6)` through pgx native and `database/sql` when
+  `GOMATH_TEST_DATABASE_URL` is set. Byte sources are bounded before they
+  are copied.
+- Revise the governed serialization decision for SQL value binding and
+  scanning:
+  - MATH-DEC-010 sha256:e2be4bee47986768a4bdcc724969264b0bc1547155be73955d5e35b448973b34
 
 ### Fixed
 
