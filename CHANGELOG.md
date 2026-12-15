@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added
+
+- Add the non-releasable `integration/postgres` test module, which
+  round-trips `numeric(20,6)` through pgx native and `database/sql` against
+  go-math v1.3.0 when `GOMATH_TEST_DATABASE_URL` is set.
+
 ### Fixed
 
 - Compare decimal division ratios without truncating large coefficient-digit
