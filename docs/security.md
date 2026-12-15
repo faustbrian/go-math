@@ -10,7 +10,9 @@ rounding and condition semantics, application CPU and memory, and input
 confidentiality. Callers own input transport, concurrency, deadlines, and
 selection of trusted resource policy; numeric text, JSON strings, binary frames,
 and operand values can be attacker-controlled. The library owns no network,
-filesystem, database, process, credential, or background-worker boundary.
+filesystem, database, process, credential, or background-worker boundary;
+decimal SQL scanning parses driver-supplied text under the same limits as
+`Parse` and opens no connection.
 Numeric operations do not implement authentication or authorization.
 
 ## Owned boundaries

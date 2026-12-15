@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Added
+
+- Add `driver.Valuer` and `sql.Scanner` to `decimal.Decimal`, so values bind to
+  and scan from SQL `numeric` and `decimal` columns in exact text form through
+  `database/sql` and pgx. `Scan` applies `Parse`'s strict grammar under
+  `DefaultLimits` to driver text and also accepts `int64`; `decimal.SQLScanner`
+  applies caller-selected limits. SQL NULL, `float64`, NaN and infinities are
+  rejected; nullable columns scan into `sql.Null[decimal.Decimal]`.
+
 ### Fixed
 
 - Compare decimal division ratios without truncating large coefficient-digit

@@ -29,6 +29,7 @@ type ParseOptions struct{ ... }
 type Result struct{ ... }
     func QuantizedQuo(ctx context.Context, numerator Decimal, denominator Decimal, scale int32, ...) (Result, error)
 type RoundingMode = gomath.RoundingMode
+type SQLScanner struct{ ... }
 ## github.com/faustbrian/go-math/encoding
 func MarshalDecimal(value decimal.Decimal) ([]byte, error)
 func MarshalFloat(value bigfloat.Float) ([]byte, error)

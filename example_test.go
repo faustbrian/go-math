@@ -2,6 +2,7 @@ package gomath_test
 
 import (
 	"context"
+	"errors"
 	"fmt"
 
 	gomath "github.com/faustbrian/go-math"
@@ -25,4 +26,19 @@ func Example_decimal() {
 	)
 	fmt.Println(result.Value, result.Conditions)
 	// Output: 20.00 rounded,inexact
+}
+
+func Example_decimalSQL() {
+	// A driver returns PostgreSQL numeric(20,6) columns as text.
+	var price decimal.Decimal
+	if err := price.Scan([]byte("19.990000")); err != nil {
+		fmt.Println(err)
+		return
+	}
+	limits := gomath.DefaultLimits()
+	limits.MaxInputDigits = 20
+	err := (&decimal.SQLScanner{Target: &price, Limits: limits}).Scan("123456789012345.000000")
+	value, _ := price.Value()
+	fmt.Println(value, errors.Is(err, decimal.ErrLimit))
+	// Output: 19.990000 true
 }
