@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.3.1 - 2026-12-15
+
 ### Added
 
 - Add the non-releasable `integration/postgres` test module, which
