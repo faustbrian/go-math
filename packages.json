@@ -85,18 +85,6 @@
       "coverage_required": true,
       "build_required": true,
       "build_tags": []
-    },
-    {
-      "module_directory": "integration/postgres",
-      "directory": ".",
-      "name": "postgres",
-      "import_path": "github.com/faustbrian/go-math/integration/postgres",
-      "kind": "harness",
-      "production": false,
-      "executable": true,
-      "coverage_required": false,
-      "build_required": true,
-      "build_tags": []
     }
   ]
 }

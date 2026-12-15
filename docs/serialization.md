@@ -34,8 +34,3 @@ write. A scanned value keeps the scale the driver reports: PostgreSQL
 native interface reports a zero as `0` without its scale. The numeric value is
 the same in both cases.
 
-The non-releasable `integration/postgres` test module round-trips
-`numeric(20,6)` values through pgx native and `database/sql`, including an
-over-limit rejection. Run it with `make -f verification/package.mk postgres`
-and `GOMATH_TEST_DATABASE_URL` set to a disposable database.
-
