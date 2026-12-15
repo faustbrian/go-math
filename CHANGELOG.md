@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.3.2 - 2026-12-15
+
 ### Changed
 
 - Move the APD and Shopspring comparison benchmarks into the non-releasable
