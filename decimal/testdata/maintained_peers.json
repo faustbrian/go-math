@@ -1,0 +1,3886 @@
+[
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-30.997",
+    "right": "1.81",
+    "value": "-29.187"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-30.997",
+    "right": "1.81",
+    "value": "-32.807"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-30.997",
+    "right": "1.81",
+    "value": "-56.10457"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-30.997",
+    "right": "1.81",
+    "value": "-17.1254143646",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-30.997",
+    "scale": -2,
+    "value": "-000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-30.997",
+    "right": "1.81",
+    "value": "-29.187"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-30.997",
+    "right": "1.81",
+    "value": "-56.10457"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-30.997",
+    "right": "1.81",
+    "value": "-32.807"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-29.938",
+    "right": "2.88",
+    "value": "-27.058"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-29.938",
+    "right": "2.88",
+    "value": "-32.818"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-29.938",
+    "right": "2.88",
+    "value": "-86.22144"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-29.938",
+    "right": "2.88",
+    "value": "-10.3951388889",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-29.938",
+    "scale": -1,
+    "value": "-30",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-29.938",
+    "right": "2.88",
+    "value": "-27.058"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-29.938",
+    "right": "2.88",
+    "value": "-86.22144"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-29.938",
+    "right": "2.88",
+    "value": "-32.818"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-28.881",
+    "right": "3.95",
+    "value": "-24.931"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-28.881",
+    "right": "3.95",
+    "value": "-32.831"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-28.881",
+    "right": "3.95",
+    "value": "-114.07995"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-28.881",
+    "right": "3.95",
+    "value": "-7.31164556962",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-28.881",
+    "value": "-29",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-28.881",
+    "right": "3.95",
+    "value": "-24.931"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-28.881",
+    "right": "3.95",
+    "value": "-114.07995"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-28.881",
+    "right": "3.95",
+    "value": "-32.831"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-27.826",
+    "right": "4.02",
+    "value": "-23.806"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-27.826",
+    "right": "4.02",
+    "value": "-31.846"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-27.826",
+    "right": "4.02",
+    "value": "-111.86052"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-27.826",
+    "right": "4.02",
+    "value": "-6.92189054726",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-27.826",
+    "scale": 1,
+    "value": "-27.8",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-27.826",
+    "right": "4.02",
+    "value": "-23.806"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-27.826",
+    "right": "4.02",
+    "value": "-111.86052"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-27.826",
+    "right": "4.02",
+    "value": "-31.846"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-26.773",
+    "right": "5.09",
+    "value": "-21.683"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-26.773",
+    "right": "5.09",
+    "value": "-31.863"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-26.773",
+    "right": "5.09",
+    "value": "-136.27457"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-26.773",
+    "right": "5.09",
+    "value": "-5.25992141454",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-26.773",
+    "scale": 2,
+    "value": "-26.77",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-26.773",
+    "right": "5.09",
+    "value": "-21.683"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-26.773",
+    "right": "5.09",
+    "value": "-136.27457"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-26.773",
+    "right": "5.09",
+    "value": "-31.863"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-25.722",
+    "right": "6.16",
+    "value": "-19.562"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-25.722",
+    "right": "6.16",
+    "value": "-31.882"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-25.722",
+    "right": "6.16",
+    "value": "-158.44752"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-25.722",
+    "right": "6.16",
+    "value": "-4.17564935065",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-25.722",
+    "scale": -2,
+    "value": "-000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-25.722",
+    "right": "6.16",
+    "value": "-19.562"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-25.722",
+    "right": "6.16",
+    "value": "-158.44752"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-25.722",
+    "right": "6.16",
+    "value": "-31.882"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-24.673",
+    "right": "7.23",
+    "value": "-17.443"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-24.673",
+    "right": "7.23",
+    "value": "-31.903"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-24.673",
+    "right": "7.23",
+    "value": "-178.38579"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-24.673",
+    "right": "7.23",
+    "value": "-3.41258644537",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-24.673",
+    "scale": -1,
+    "value": "-20",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-24.673",
+    "right": "7.23",
+    "value": "-17.443"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-24.673",
+    "right": "7.23",
+    "value": "-178.38579"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-24.673",
+    "right": "7.23",
+    "value": "-31.903"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-23.626",
+    "right": "8.30",
+    "value": "-15.326"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-23.626",
+    "right": "8.30",
+    "value": "-31.926"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-23.626",
+    "right": "8.30",
+    "value": "-196.09580"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-23.626",
+    "right": "8.30",
+    "value": "-2.84650602410",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-23.626",
+    "value": "-24",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-23.626",
+    "right": "8.30",
+    "value": "-15.326"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-23.626",
+    "right": "8.30",
+    "value": "-196.0958"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-23.626",
+    "right": "8.30",
+    "value": "-31.926"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-22.581",
+    "right": "9.37",
+    "value": "-13.211"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-22.581",
+    "right": "9.37",
+    "value": "-31.951"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-22.581",
+    "right": "9.37",
+    "value": "-211.58397"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-22.581",
+    "right": "9.37",
+    "value": "-2.40992529349",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-22.581",
+    "scale": 1,
+    "value": "-22.6",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-22.581",
+    "right": "9.37",
+    "value": "-13.211"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-22.581",
+    "right": "9.37",
+    "value": "-211.58397"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-22.581",
+    "right": "9.37",
+    "value": "-31.951"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-21.538",
+    "right": "10.44",
+    "value": "-11.098"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-21.538",
+    "right": "10.44",
+    "value": "-31.978"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-21.538",
+    "right": "10.44",
+    "value": "-224.85672"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-21.538",
+    "right": "10.44",
+    "value": "-2.06302681992",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-21.538",
+    "scale": 2,
+    "value": "-21.54",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-21.538",
+    "right": "10.44",
+    "value": "-11.098"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-21.538",
+    "right": "10.44",
+    "value": "-224.85672"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-21.538",
+    "right": "10.44",
+    "value": "-31.978"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-20.497",
+    "right": "11.51",
+    "value": "-8.987"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-20.497",
+    "right": "11.51",
+    "value": "-32.007"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-20.497",
+    "right": "11.51",
+    "value": "-235.92047"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-20.497",
+    "right": "11.51",
+    "value": "-1.78079930495",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-20.497",
+    "scale": -2,
+    "value": "-000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-20.497",
+    "right": "11.51",
+    "value": "-8.987"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-20.497",
+    "right": "11.51",
+    "value": "-235.92047"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-20.497",
+    "right": "11.51",
+    "value": "-32.007"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-19.458",
+    "right": "12.58",
+    "value": "-6.878"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-19.458",
+    "right": "12.58",
+    "value": "-32.038"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-19.458",
+    "right": "12.58",
+    "value": "-244.78164"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-19.458",
+    "right": "12.58",
+    "value": "-1.54674085851",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-19.458",
+    "scale": -1,
+    "value": "-20",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-19.458",
+    "right": "12.58",
+    "value": "-6.878"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-19.458",
+    "right": "12.58",
+    "value": "-244.78164"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-19.458",
+    "right": "12.58",
+    "value": "-32.038"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-18.421",
+    "right": "13.65",
+    "value": "-4.771"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-18.421",
+    "right": "13.65",
+    "value": "-32.071"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-18.421",
+    "right": "13.65",
+    "value": "-251.44665"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-18.421",
+    "right": "13.65",
+    "value": "-1.34952380952",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-18.421",
+    "value": "-18",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-18.421",
+    "right": "13.65",
+    "value": "-4.771"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-18.421",
+    "right": "13.65",
+    "value": "-251.44665"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-18.421",
+    "right": "13.65",
+    "value": "-32.071"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-17.386",
+    "right": "14.72",
+    "value": "-2.666"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-17.386",
+    "right": "14.72",
+    "value": "-32.106"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-17.386",
+    "right": "14.72",
+    "value": "-255.92192"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-17.386",
+    "right": "14.72",
+    "value": "-1.18111413043",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-17.386",
+    "scale": 1,
+    "value": "-17.4",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-17.386",
+    "right": "14.72",
+    "value": "-2.666"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-17.386",
+    "right": "14.72",
+    "value": "-255.92192"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-17.386",
+    "right": "14.72",
+    "value": "-32.106"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-16.353",
+    "right": "15.79",
+    "value": "-0.563"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-16.353",
+    "right": "15.79",
+    "value": "-32.143"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-16.353",
+    "right": "15.79",
+    "value": "-258.21387"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-16.353",
+    "right": "15.79",
+    "value": "-1.03565547815",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-16.353",
+    "scale": 2,
+    "value": "-16.35",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-16.353",
+    "right": "15.79",
+    "value": "-0.563"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-16.353",
+    "right": "15.79",
+    "value": "-258.21387"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-16.353",
+    "right": "15.79",
+    "value": "-32.143"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-15.322",
+    "right": "16.86",
+    "value": "1.538"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-15.322",
+    "right": "16.86",
+    "value": "-32.182"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-15.322",
+    "right": "16.86",
+    "value": "-258.32892"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-15.322",
+    "right": "16.86",
+    "value": "-0.908778173191",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-15.322",
+    "scale": -2,
+    "value": "-000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-15.322",
+    "right": "16.86",
+    "value": "1.538"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-15.322",
+    "right": "16.86",
+    "value": "-258.32892"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-15.322",
+    "right": "16.86",
+    "value": "-32.182"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-14.293",
+    "right": "17.93",
+    "value": "3.637"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-14.293",
+    "right": "17.93",
+    "value": "-32.223"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-14.293",
+    "right": "17.93",
+    "value": "-256.27349"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-14.293",
+    "right": "17.93",
+    "value": "-0.797155605131",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-14.293",
+    "scale": -1,
+    "value": "-10",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-14.293",
+    "right": "17.93",
+    "value": "3.637"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-14.293",
+    "right": "17.93",
+    "value": "-256.27349"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-14.293",
+    "right": "17.93",
+    "value": "-32.223"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-13.266",
+    "right": "18.00",
+    "value": "4.734"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-13.266",
+    "right": "18.00",
+    "value": "-31.266"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-13.266",
+    "right": "18.00",
+    "value": "-238.78800"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-13.266",
+    "right": "18.00",
+    "value": "-0.737000000000"
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-13.266",
+    "value": "-13",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-13.266",
+    "right": "18.00",
+    "value": "4.734"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-13.266",
+    "right": "18.00",
+    "value": "-238.788"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-13.266",
+    "right": "18.00",
+    "value": "-31.266"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-12.241",
+    "right": "19.07",
+    "value": "6.829"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-12.241",
+    "right": "19.07",
+    "value": "-31.311"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-12.241",
+    "right": "19.07",
+    "value": "-233.43587"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-12.241",
+    "right": "19.07",
+    "value": "-0.641898269533",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-12.241",
+    "scale": 1,
+    "value": "-12.2",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-12.241",
+    "right": "19.07",
+    "value": "6.829"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-12.241",
+    "right": "19.07",
+    "value": "-233.43587"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-12.241",
+    "right": "19.07",
+    "value": "-31.311"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-11.218",
+    "right": "20.14",
+    "value": "8.922"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-11.218",
+    "right": "20.14",
+    "value": "-31.358"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-11.218",
+    "right": "20.14",
+    "value": "-225.93052"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-11.218",
+    "right": "20.14",
+    "value": "-0.557000993049",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-11.218",
+    "scale": 2,
+    "value": "-11.22",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-11.218",
+    "right": "20.14",
+    "value": "8.922"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-11.218",
+    "right": "20.14",
+    "value": "-225.93052"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-11.218",
+    "right": "20.14",
+    "value": "-31.358"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-10.197",
+    "right": "21.21",
+    "value": "11.013"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-10.197",
+    "right": "21.21",
+    "value": "-31.407"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-10.197",
+    "right": "21.21",
+    "value": "-216.27837"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-10.197",
+    "right": "21.21",
+    "value": "-0.480763790665",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-10.197",
+    "scale": -2,
+    "value": "-000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-10.197",
+    "right": "21.21",
+    "value": "11.013"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-10.197",
+    "right": "21.21",
+    "value": "-216.27837"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-10.197",
+    "right": "21.21",
+    "value": "-31.407"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-9.178",
+    "right": "22.28",
+    "value": "13.102"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-9.178",
+    "right": "22.28",
+    "value": "-31.458"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-9.178",
+    "right": "22.28",
+    "value": "-204.48584"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-9.178",
+    "right": "22.28",
+    "value": "-0.411938958707",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-9.178",
+    "scale": -1,
+    "value": "-10",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-9.178",
+    "right": "22.28",
+    "value": "13.102"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-9.178",
+    "right": "22.28",
+    "value": "-204.48584"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-9.178",
+    "right": "22.28",
+    "value": "-31.458"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-8.161",
+    "right": "23.35",
+    "value": "15.189"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-8.161",
+    "right": "23.35",
+    "value": "-31.511"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-8.161",
+    "right": "23.35",
+    "value": "-190.55935"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-8.161",
+    "right": "23.35",
+    "value": "-0.349507494647",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-8.161",
+    "value": "-8",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-8.161",
+    "right": "23.35",
+    "value": "15.189"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-8.161",
+    "right": "23.35",
+    "value": "-190.55935"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-8.161",
+    "right": "23.35",
+    "value": "-31.511"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-7.146",
+    "right": "24.42",
+    "value": "17.274"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-7.146",
+    "right": "24.42",
+    "value": "-31.566"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-7.146",
+    "right": "24.42",
+    "value": "-174.50532"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-7.146",
+    "right": "24.42",
+    "value": "-0.292628992629",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-7.146",
+    "scale": 1,
+    "value": "-7.1",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-7.146",
+    "right": "24.42",
+    "value": "17.274"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-7.146",
+    "right": "24.42",
+    "value": "-174.50532"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-7.146",
+    "right": "24.42",
+    "value": "-31.566"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-6.133",
+    "right": "25.49",
+    "value": "19.357"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-6.133",
+    "right": "25.49",
+    "value": "-31.623"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-6.133",
+    "right": "25.49",
+    "value": "-156.33017"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-6.133",
+    "right": "25.49",
+    "value": "-0.240604158494",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-6.133",
+    "scale": 2,
+    "value": "-6.13",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-6.133",
+    "right": "25.49",
+    "value": "19.357"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-6.133",
+    "right": "25.49",
+    "value": "-156.33017"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-6.133",
+    "right": "25.49",
+    "value": "-31.623"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-5.122",
+    "right": "26.56",
+    "value": "21.438"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-5.122",
+    "right": "26.56",
+    "value": "-31.682"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-5.122",
+    "right": "26.56",
+    "value": "-136.04032"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-5.122",
+    "right": "26.56",
+    "value": "-0.192846385542",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-5.122",
+    "scale": -2,
+    "value": "-000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-5.122",
+    "right": "26.56",
+    "value": "21.438"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-5.122",
+    "right": "26.56",
+    "value": "-136.04032"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-5.122",
+    "right": "26.56",
+    "value": "-31.682"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-4.113",
+    "right": "27.63",
+    "value": "23.517"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-4.113",
+    "right": "27.63",
+    "value": "-31.743"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-4.113",
+    "right": "27.63",
+    "value": "-113.64219"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-4.113",
+    "right": "27.63",
+    "value": "-0.148859934853",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-4.113",
+    "scale": -1,
+    "value": "-00",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-4.113",
+    "right": "27.63",
+    "value": "23.517"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-4.113",
+    "right": "27.63",
+    "value": "-113.64219"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-4.113",
+    "right": "27.63",
+    "value": "-31.743"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-3.106",
+    "right": "28.70",
+    "value": "25.594"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-3.106",
+    "right": "28.70",
+    "value": "-31.806"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-3.106",
+    "right": "28.70",
+    "value": "-89.14220"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-3.106",
+    "right": "28.70",
+    "value": "-0.108222996516",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-3.106",
+    "value": "-3",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-3.106",
+    "right": "28.70",
+    "value": "25.594"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-3.106",
+    "right": "28.70",
+    "value": "-89.1422"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-3.106",
+    "right": "28.70",
+    "value": "-31.806"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-2.101",
+    "right": "29.77",
+    "value": "27.669"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-2.101",
+    "right": "29.77",
+    "value": "-31.871"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-2.101",
+    "right": "29.77",
+    "value": "-62.54677"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-2.101",
+    "right": "29.77",
+    "value": "-0.0705744037622",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-2.101",
+    "scale": 1,
+    "value": "-2.1",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-2.101",
+    "right": "29.77",
+    "value": "27.669"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-2.101",
+    "right": "29.77",
+    "value": "-62.54677"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-2.101",
+    "right": "29.77",
+    "value": "-31.871"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "-1.098",
+    "right": "30.84",
+    "value": "29.742"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "-1.098",
+    "right": "30.84",
+    "value": "-31.938"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "-1.098",
+    "right": "30.84",
+    "value": "-33.86232"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "-1.098",
+    "right": "30.84",
+    "value": "-0.0356031128405",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "-1.098",
+    "scale": 2,
+    "value": "-1.10",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "-1.098",
+    "right": "30.84",
+    "value": "29.742"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "-1.098",
+    "right": "30.84",
+    "value": "-33.86232"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "-1.098",
+    "right": "30.84",
+    "value": "-31.938"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "0.097",
+    "right": "31.91",
+    "value": "32.007"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "0.097",
+    "right": "31.91",
+    "value": "-31.813"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "0.097",
+    "right": "31.91",
+    "value": "3.09527"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "0.097",
+    "right": "31.91",
+    "value": "0.00303979943591",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "0.097",
+    "scale": -2,
+    "value": "000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "0.097",
+    "right": "31.91",
+    "value": "32.007"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "0.097",
+    "right": "31.91",
+    "value": "3.09527"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "0.097",
+    "right": "31.91",
+    "value": "-31.813"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "1.098",
+    "right": "32.98",
+    "value": "34.078"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "1.098",
+    "right": "32.98",
+    "value": "-31.882"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "1.098",
+    "right": "32.98",
+    "value": "36.21204"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "1.098",
+    "right": "32.98",
+    "value": "0.0332929047908",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "1.098",
+    "scale": -1,
+    "value": "00",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "1.098",
+    "right": "32.98",
+    "value": "34.078"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "1.098",
+    "right": "32.98",
+    "value": "36.21204"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "1.098",
+    "right": "32.98",
+    "value": "-31.882"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "2.101",
+    "right": "33.05",
+    "value": "35.151"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "2.101",
+    "right": "33.05",
+    "value": "-30.949"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "2.101",
+    "right": "33.05",
+    "value": "69.43805"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "2.101",
+    "right": "33.05",
+    "value": "0.0635703479576",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "2.101",
+    "value": "2",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "2.101",
+    "right": "33.05",
+    "value": "35.151"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "2.101",
+    "right": "33.05",
+    "value": "69.43805"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "2.101",
+    "right": "33.05",
+    "value": "-30.949"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "3.106",
+    "right": "34.12",
+    "value": "37.226"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "3.106",
+    "right": "34.12",
+    "value": "-31.014"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "3.106",
+    "right": "34.12",
+    "value": "105.97672"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "3.106",
+    "right": "34.12",
+    "value": "0.0910316529894",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "3.106",
+    "scale": 1,
+    "value": "3.1",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "3.106",
+    "right": "34.12",
+    "value": "37.226"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "3.106",
+    "right": "34.12",
+    "value": "105.97672"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "3.106",
+    "right": "34.12",
+    "value": "-31.014"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "4.113",
+    "right": "35.19",
+    "value": "39.303"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "4.113",
+    "right": "35.19",
+    "value": "-31.077"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "4.113",
+    "right": "35.19",
+    "value": "144.73647"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "4.113",
+    "right": "35.19",
+    "value": "0.116879795396",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "4.113",
+    "scale": 2,
+    "value": "4.11",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "4.113",
+    "right": "35.19",
+    "value": "39.303"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "4.113",
+    "right": "35.19",
+    "value": "144.73647"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "4.113",
+    "right": "35.19",
+    "value": "-31.077"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "5.122",
+    "right": "36.26",
+    "value": "41.382"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "5.122",
+    "right": "36.26",
+    "value": "-31.138"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "5.122",
+    "right": "36.26",
+    "value": "185.72372"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "5.122",
+    "right": "36.26",
+    "value": "0.141257584115",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "5.122",
+    "scale": -2,
+    "value": "000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "5.122",
+    "right": "36.26",
+    "value": "41.382"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "5.122",
+    "right": "36.26",
+    "value": "185.72372"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "5.122",
+    "right": "36.26",
+    "value": "-31.138"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "6.133",
+    "right": "37.33",
+    "value": "43.463"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "6.133",
+    "right": "37.33",
+    "value": "-31.197"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "6.133",
+    "right": "37.33",
+    "value": "228.94489"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "6.133",
+    "right": "37.33",
+    "value": "0.164291454594",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "6.133",
+    "scale": -1,
+    "value": "10",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "6.133",
+    "right": "37.33",
+    "value": "43.463"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "6.133",
+    "right": "37.33",
+    "value": "228.94489"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "6.133",
+    "right": "37.33",
+    "value": "-31.197"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "7.146",
+    "right": "38.40",
+    "value": "45.546"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "7.146",
+    "right": "38.40",
+    "value": "-31.254"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "7.146",
+    "right": "38.40",
+    "value": "274.40640"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "7.146",
+    "right": "38.40",
+    "value": "0.186093750000"
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "7.146",
+    "value": "7",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "7.146",
+    "right": "38.40",
+    "value": "45.546"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "7.146",
+    "right": "38.40",
+    "value": "274.4064"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "7.146",
+    "right": "38.40",
+    "value": "-31.254"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "8.161",
+    "right": "39.47",
+    "value": "47.631"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "8.161",
+    "right": "39.47",
+    "value": "-31.309"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "8.161",
+    "right": "39.47",
+    "value": "322.11467"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "8.161",
+    "right": "39.47",
+    "value": "0.206764631366",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "8.161",
+    "scale": 1,
+    "value": "8.2",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "8.161",
+    "right": "39.47",
+    "value": "47.631"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "8.161",
+    "right": "39.47",
+    "value": "322.11467"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "8.161",
+    "right": "39.47",
+    "value": "-31.309"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "9.178",
+    "right": "40.54",
+    "value": "49.718"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "9.178",
+    "right": "40.54",
+    "value": "-31.362"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "9.178",
+    "right": "40.54",
+    "value": "372.07612"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "9.178",
+    "right": "40.54",
+    "value": "0.226393685249",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "9.178",
+    "scale": 2,
+    "value": "9.18",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "9.178",
+    "right": "40.54",
+    "value": "49.718"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "9.178",
+    "right": "40.54",
+    "value": "372.07612"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "9.178",
+    "right": "40.54",
+    "value": "-31.362"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "10.197",
+    "right": "41.61",
+    "value": "51.807"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "10.197",
+    "right": "41.61",
+    "value": "-31.413"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "10.197",
+    "right": "41.61",
+    "value": "424.29717"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "10.197",
+    "right": "41.61",
+    "value": "0.245061283345",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "10.197",
+    "scale": -2,
+    "value": "000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "10.197",
+    "right": "41.61",
+    "value": "51.807"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "10.197",
+    "right": "41.61",
+    "value": "424.29717"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "10.197",
+    "right": "41.61",
+    "value": "-31.413"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "11.218",
+    "right": "42.68",
+    "value": "53.898"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "11.218",
+    "right": "42.68",
+    "value": "-31.462"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "11.218",
+    "right": "42.68",
+    "value": "478.78424"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "11.218",
+    "right": "42.68",
+    "value": "0.262839737582",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "11.218",
+    "scale": -1,
+    "value": "10",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "11.218",
+    "right": "42.68",
+    "value": "53.898"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "11.218",
+    "right": "42.68",
+    "value": "478.78424"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "11.218",
+    "right": "42.68",
+    "value": "-31.462"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "12.241",
+    "right": "43.75",
+    "value": "55.991"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "12.241",
+    "right": "43.75",
+    "value": "-31.509"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "12.241",
+    "right": "43.75",
+    "value": "535.54375"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "12.241",
+    "right": "43.75",
+    "value": "0.279794285714",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "12.241",
+    "value": "12",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "12.241",
+    "right": "43.75",
+    "value": "55.991"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "12.241",
+    "right": "43.75",
+    "value": "535.54375"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "12.241",
+    "right": "43.75",
+    "value": "-31.509"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "13.266",
+    "right": "44.82",
+    "value": "58.086"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "13.266",
+    "right": "44.82",
+    "value": "-31.554"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "13.266",
+    "right": "44.82",
+    "value": "594.58212"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "13.266",
+    "right": "44.82",
+    "value": "0.295983935743",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "13.266",
+    "scale": 1,
+    "value": "13.3",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "13.266",
+    "right": "44.82",
+    "value": "58.086"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "13.266",
+    "right": "44.82",
+    "value": "594.58212"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "13.266",
+    "right": "44.82",
+    "value": "-31.554"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "14.293",
+    "right": "45.89",
+    "value": "60.183"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "14.293",
+    "right": "45.89",
+    "value": "-31.597"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "14.293",
+    "right": "45.89",
+    "value": "655.90577"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "14.293",
+    "right": "45.89",
+    "value": "0.311462192199",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "14.293",
+    "scale": 2,
+    "value": "14.29",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "14.293",
+    "right": "45.89",
+    "value": "60.183"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "14.293",
+    "right": "45.89",
+    "value": "655.90577"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "14.293",
+    "right": "45.89",
+    "value": "-31.597"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "15.322",
+    "right": "46.96",
+    "value": "62.282"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "15.322",
+    "right": "46.96",
+    "value": "-31.638"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "15.322",
+    "right": "46.96",
+    "value": "719.52112"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "15.322",
+    "right": "46.96",
+    "value": "0.326277683135",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "15.322",
+    "scale": -2,
+    "value": "000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "15.322",
+    "right": "46.96",
+    "value": "62.282"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "15.322",
+    "right": "46.96",
+    "value": "719.52112"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "15.322",
+    "right": "46.96",
+    "value": "-31.638"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "16.353",
+    "right": "47.03",
+    "value": "63.383"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "16.353",
+    "right": "47.03",
+    "value": "-30.677"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "16.353",
+    "right": "47.03",
+    "value": "769.08159"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "16.353",
+    "right": "47.03",
+    "value": "0.347714224963",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "16.353",
+    "scale": -1,
+    "value": "20",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "16.353",
+    "right": "47.03",
+    "value": "63.383"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "16.353",
+    "right": "47.03",
+    "value": "769.08159"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "16.353",
+    "right": "47.03",
+    "value": "-30.677"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "17.386",
+    "right": "48.10",
+    "value": "65.486"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "17.386",
+    "right": "48.10",
+    "value": "-30.714"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "17.386",
+    "right": "48.10",
+    "value": "836.26660"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "17.386",
+    "right": "48.10",
+    "value": "0.361455301455",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "17.386",
+    "value": "17",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "17.386",
+    "right": "48.10",
+    "value": "65.486"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "17.386",
+    "right": "48.10",
+    "value": "836.2666"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "17.386",
+    "right": "48.10",
+    "value": "-30.714"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "18.421",
+    "right": "49.17",
+    "value": "67.591"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "18.421",
+    "right": "49.17",
+    "value": "-30.749"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "18.421",
+    "right": "49.17",
+    "value": "905.76057"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "18.421",
+    "right": "49.17",
+    "value": "0.374639007525",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "18.421",
+    "scale": 1,
+    "value": "18.4",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "18.421",
+    "right": "49.17",
+    "value": "67.591"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "18.421",
+    "right": "49.17",
+    "value": "905.76057"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "18.421",
+    "right": "49.17",
+    "value": "-30.749"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "19.458",
+    "right": "50.24",
+    "value": "69.698"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "19.458",
+    "right": "50.24",
+    "value": "-30.782"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "19.458",
+    "right": "50.24",
+    "value": "977.56992"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "19.458",
+    "right": "50.24",
+    "value": "0.387300955414",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "19.458",
+    "scale": 2,
+    "value": "19.46",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "19.458",
+    "right": "50.24",
+    "value": "69.698"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "19.458",
+    "right": "50.24",
+    "value": "977.56992"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "19.458",
+    "right": "50.24",
+    "value": "-30.782"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "20.497",
+    "right": "51.31",
+    "value": "71.807"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "20.497",
+    "right": "51.31",
+    "value": "-30.813"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "20.497",
+    "right": "51.31",
+    "value": "1051.70107"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "20.497",
+    "right": "51.31",
+    "value": "0.399473786786",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "20.497",
+    "scale": -2,
+    "value": "000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "20.497",
+    "right": "51.31",
+    "value": "71.807"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "20.497",
+    "right": "51.31",
+    "value": "1051.70107"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "20.497",
+    "right": "51.31",
+    "value": "-30.813"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "21.538",
+    "right": "52.38",
+    "value": "73.918"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "21.538",
+    "right": "52.38",
+    "value": "-30.842"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "21.538",
+    "right": "52.38",
+    "value": "1128.16044"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "21.538",
+    "right": "52.38",
+    "value": "0.411187476136",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "21.538",
+    "scale": -1,
+    "value": "20",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "21.538",
+    "right": "52.38",
+    "value": "73.918"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "21.538",
+    "right": "52.38",
+    "value": "1128.16044"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "21.538",
+    "right": "52.38",
+    "value": "-30.842"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "22.581",
+    "right": "53.45",
+    "value": "76.031"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "22.581",
+    "right": "53.45",
+    "value": "-30.869"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "22.581",
+    "right": "53.45",
+    "value": "1206.95445"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "22.581",
+    "right": "53.45",
+    "value": "0.422469597755",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "22.581",
+    "value": "23",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "22.581",
+    "right": "53.45",
+    "value": "76.031"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "22.581",
+    "right": "53.45",
+    "value": "1206.95445"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "22.581",
+    "right": "53.45",
+    "value": "-30.869"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "23.626",
+    "right": "54.52",
+    "value": "78.146"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "23.626",
+    "right": "54.52",
+    "value": "-30.894"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "23.626",
+    "right": "54.52",
+    "value": "1288.08952"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "23.626",
+    "right": "54.52",
+    "value": "0.433345561262",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "23.626",
+    "scale": 1,
+    "value": "23.6",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "23.626",
+    "right": "54.52",
+    "value": "78.146"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "23.626",
+    "right": "54.52",
+    "value": "1288.08952"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "23.626",
+    "right": "54.52",
+    "value": "-30.894"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "24.673",
+    "right": "55.59",
+    "value": "80.263"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "24.673",
+    "right": "55.59",
+    "value": "-30.917"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "24.673",
+    "right": "55.59",
+    "value": "1371.57207"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "24.673",
+    "right": "55.59",
+    "value": "0.443838819932",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "24.673",
+    "scale": 2,
+    "value": "24.67",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "24.673",
+    "right": "55.59",
+    "value": "80.263"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "24.673",
+    "right": "55.59",
+    "value": "1371.57207"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "24.673",
+    "right": "55.59",
+    "value": "-30.917"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "25.722",
+    "right": "56.66",
+    "value": "82.382"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "25.722",
+    "right": "56.66",
+    "value": "-30.938"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "25.722",
+    "right": "56.66",
+    "value": "1457.40852"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "25.722",
+    "right": "56.66",
+    "value": "0.453971055418",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "25.722",
+    "scale": -2,
+    "value": "000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "25.722",
+    "right": "56.66",
+    "value": "82.382"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "25.722",
+    "right": "56.66",
+    "value": "1457.40852"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "25.722",
+    "right": "56.66",
+    "value": "-30.938"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "26.773",
+    "right": "57.73",
+    "value": "84.503"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "26.773",
+    "right": "57.73",
+    "value": "-30.957"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "26.773",
+    "right": "57.73",
+    "value": "1545.60529"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "26.773",
+    "right": "57.73",
+    "value": "0.463762341937",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "26.773",
+    "scale": -1,
+    "value": "30",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "26.773",
+    "right": "57.73",
+    "value": "84.503"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "26.773",
+    "right": "57.73",
+    "value": "1545.60529"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "26.773",
+    "right": "57.73",
+    "value": "-30.957"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "27.826",
+    "right": "58.80",
+    "value": "86.626"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "27.826",
+    "right": "58.80",
+    "value": "-30.974"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "27.826",
+    "right": "58.80",
+    "value": "1636.16880"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "27.826",
+    "right": "58.80",
+    "value": "0.473231292517",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "27.826",
+    "value": "28",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "27.826",
+    "right": "58.80",
+    "value": "86.626"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "27.826",
+    "right": "58.80",
+    "value": "1636.1688"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "27.826",
+    "right": "58.80",
+    "value": "-30.974"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "28.881",
+    "right": "59.87",
+    "value": "88.751"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "28.881",
+    "right": "59.87",
+    "value": "-30.989"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "28.881",
+    "right": "59.87",
+    "value": "1729.10547"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "28.881",
+    "right": "59.87",
+    "value": "0.482395189577",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "28.881",
+    "scale": 1,
+    "value": "28.9",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "28.881",
+    "right": "59.87",
+    "value": "88.751"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "28.881",
+    "right": "59.87",
+    "value": "1729.10547"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "28.881",
+    "right": "59.87",
+    "value": "-30.989"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "29.938",
+    "right": "60.94",
+    "value": "90.878"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "29.938",
+    "right": "60.94",
+    "value": "-31.002"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "29.938",
+    "right": "60.94",
+    "value": "1824.42172"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "29.938",
+    "right": "60.94",
+    "value": "0.491270101739",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "29.938",
+    "scale": 2,
+    "value": "29.94",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "29.938",
+    "right": "60.94",
+    "value": "90.878"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "29.938",
+    "right": "60.94",
+    "value": "1824.42172"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "29.938",
+    "right": "60.94",
+    "value": "-31.002"
+  },
+  {
+    "peer": "apd",
+    "operation": "add",
+    "left": "30.997",
+    "right": "61.01",
+    "value": "92.007"
+  },
+  {
+    "peer": "apd",
+    "operation": "subtract",
+    "left": "30.997",
+    "right": "61.01",
+    "value": "-30.013"
+  },
+  {
+    "peer": "apd",
+    "operation": "multiply",
+    "left": "30.997",
+    "right": "61.01",
+    "value": "1891.12697"
+  },
+  {
+    "peer": "apd",
+    "operation": "divide",
+    "left": "30.997",
+    "right": "61.01",
+    "value": "0.508064251762",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "apd",
+    "operation": "quantize",
+    "left": "30.997",
+    "scale": -2,
+    "value": "000",
+    "conditions": [
+      "rounded",
+      "inexact"
+    ]
+  },
+  {
+    "peer": "shopspring",
+    "operation": "add",
+    "left": "30.997",
+    "right": "61.01",
+    "value": "92.007"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "multiply",
+    "left": "30.997",
+    "right": "61.01",
+    "value": "1891.12697"
+  },
+  {
+    "peer": "shopspring",
+    "operation": "subtract",
+    "left": "30.997",
+    "right": "61.01",
+    "value": "-30.013"
+  }
+]

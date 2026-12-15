@@ -201,8 +201,6 @@
         "github.com/faustbrian/go-rule-engine/adapters/measurement"
       ],
       "external_runtime_dependencies": [
-        "github.com/cockroachdb/apd/v3",
-        "github.com/shopspring/decimal",
         "go.uber.org/goleak"
       ],
       "required_services": [],
@@ -232,6 +230,54 @@
         "lint": true,
         "mutation": true,
         "race": true,
+        "security": true,
+        "tests": true
+      }
+    },
+    {
+      "directory": "benchmarks/comparison",
+      "module_path": "github.com/faustbrian/go-math/benchmarks/comparison",
+      "go_version": "1.27.0",
+      "packages": [],
+      "purpose": "This non-releasable module isolates comparison dependencies from the public math module. It benchmarks decimal addition against APD and Shopspring and runs the maintained-peer differential test against both.",
+      "lifecycle": "internal",
+      "kind": "benchmark harness",
+      "releasable": false,
+      "family": "domain-utilities",
+      "family_label": "Domain Utilities",
+      "family_description": "Domain-specific immutable values, algorithms, parsers, proofs, and calculations.",
+      "family_order": 8,
+      "version": "unreleased",
+      "tag_prefix": "benchmarks/comparison/v",
+      "owned_dependencies": [
+        "github.com/faustbrian/go-math"
+      ],
+      "reverse_owned_dependencies": [],
+      "external_runtime_dependencies": [
+        "github.com/cockroachdb/apd/v3",
+        "github.com/shopspring/decimal",
+        "go.uber.org/goleak"
+      ],
+      "required_services": [],
+      "build_tags": [],
+      "test_tags": [],
+      "interoperability_tools": [],
+      "specifications": [],
+      "conformance_corpora": [],
+      "provenance": [],
+      "goal_files": [],
+      "goal_status": "not-applicable",
+      "goal_evidence": [],
+      "gates": {
+        "api_compatibility": false,
+        "benchmarks": false,
+        "conformance": false,
+        "coverage": false,
+        "documentation": true,
+        "fuzz": false,
+        "lint": true,
+        "mutation": false,
+        "race": false,
         "security": true,
         "tests": true
       }

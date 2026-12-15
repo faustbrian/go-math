@@ -82,6 +82,9 @@ supported decisions and skip unsupported corpus semantics.
 | --- | --- | --- |
 | `allocation_test.go` | test | ordinary |
 | `benchmark_test.go` | test | ordinary |
+| `benchmarks/comparison/benchmark_test.go` | test | ordinary |
+| `benchmarks/comparison/differential_test.go` | test | ordinary |
+| `benchmarks/comparison/leak_test.go` | test | ordinary |
 | `bigfloat/aaa_mutation_contract_test.go` | test | ordinary |
 | `bigfloat/bigfloat.go` | source | ordinary |
 | `bigfloat/bigfloat_test.go` | test | ordinary |

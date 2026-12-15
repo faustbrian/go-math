@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+### Changed
+
+- Move the APD and Shopspring comparison benchmarks into the non-releasable
+  `benchmarks/comparison` module. The maintained-peer differential test now
+  checks go-math against recorded peer results, which that module recomputes
+  with the live libraries.
+  The go-math module no longer requires `github.com/cockroachdb/apd/v3` or
+  `github.com/shopspring/decimal`, so consumers no longer get them in their
+  module graph. No import path or API changes.
+
 ### Fixed
 
 - Compare decimal division ratios without truncating large coefficient-digit
