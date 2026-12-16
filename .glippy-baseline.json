@@ -7,6 +7,13 @@
       "message_key": "iota-mixed-const-group",
       "source_fingerprint": "f89f8e1ca6fa6ec07a03896bd818db8c29dcd6bd0f4b1de8b04a4646421c4c0a",
       "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "decimal/decimal.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "5c032b0d774bb0b2f583546512c5c86fcda49edee4f6529d4bb15f96dc30d434",
+      "count": 1
     }
   ]
 }
