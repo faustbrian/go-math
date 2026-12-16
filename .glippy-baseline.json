@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "iota-mixed-const-group",
+      "path": "decimal/bare_point_test.go",
+      "message_key": "iota-mixed-const-group",
+      "source_fingerprint": "f89f8e1ca6fa6ec07a03896bd818db8c29dcd6bd0f4b1de8b04a4646421c4c0a",
+      "count": 1
+    }
+  ]
+}
