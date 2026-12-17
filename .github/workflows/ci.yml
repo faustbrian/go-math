@@ -5,261 +5,150 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 3 * * 1'
   workflow_dispatch:
-    inputs:
-      release_dry_run:
-        description: Run the stable release rehearsal
-        required: false
-        default: false
-        type: boolean
-      native_security_qualification:
-        description: Qualify native security checks with reviewed source tooling
-        required: false
-        default: false
-        type: boolean
-      root_release_qualification:
-        description: Qualify the root release with the pinned source-built verifier
-        required: false
-        default: false
-        type: boolean
 
 permissions:
   contents: read
-  security-events: write
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  qualification-inputs:
-    name: Validate qualification selection
+  check:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions:
-      contents: read
+    timeout-minutes: 30
     steps:
-      - name: Reject combined qualification selectors
-        env:
-          ROOT_QUALIFICATION: ${{ inputs.root_release_qualification || false }}
-          NATIVE_QUALIFICATION: ${{ inputs.native_security_qualification || false }}
-          RELEASE_DRY_RUN: ${{ inputs.release_dry_run || false }}
-        run: |
-          set -euo pipefail
-          selected=0
-          for selector in "${ROOT_QUALIFICATION}" "${NATIVE_QUALIFICATION}" "${RELEASE_DRY_RUN}"; do
-            if [[ "${selector}" == true ]]; then
-              selected=$((selected + 1))
-            fi
-          done
-          if (( selected > 1 )); then
-            echo 'root qualification, native security, and stable release rehearsal are separate selections' >&2
-            exit 1
-          fi
-
-  ci:
-    needs: qualification-inputs
-    if: github.event_name != 'workflow_dispatch' || !inputs.native_security_qualification
-    uses: faustbrian/go-library-tools/.github/workflows/library-ci.yml@2e4cbadf9ff46cd170548f9374eeecb19b898749 # v2.13.0
-    with:
-      tooling_sha: 2e4cbadf9ff46cd170548f9374eeecb19b898749
-      source_bootstrap: false
-      source_documentation: check
-      public_dependencies: true
-      release_dry_run: ${{ inputs.release_dry_run || false }}
-
-  native-security:
-    name: Native security qualification (not release CI)
-    if: github.event_name == 'workflow_dispatch' && inputs.native_security_qualification
-    needs: qualification-inputs
-    runs-on: ubuntu-24.04
-    timeout-minutes: 90
-    permissions:
-      contents: read
-    env:
-      GOENV: off
-      GOWORK: off
-      GOTOOLCHAIN: local
-      GOMAXPROCS: '2'
-      GOFLAGS: -p=1
-      GOPROXY: https://proxy.golang.org
-      GOSUMDB: sum.golang.org
-      GOPRIVATE: ''
-      GONOPROXY: ''
-      GONOSUMDB: ''
-    steps:
-      - name: Reject conflicting qualification selectors
-        env:
-          RELEASE_DRY_RUN: ${{ inputs.release_dry_run }}
-        run: |
-          if [[ "${RELEASE_DRY_RUN}" == true ]]; then
-            echo 'native qualification and release rehearsal are separate selections' >&2
-            exit 1
-          fi
-      - name: Initialize task-owned caches
-        env:
-          TASK_ROOT: ${{ runner.temp }}/math-native-${{ github.run_id }}-${{ github.run_attempt }}
-        run: |
-          set -euo pipefail
-          mkdir -p "${TASK_ROOT}/build" "${TASK_ROOT}/modules" "${TASK_ROOT}/tmp" "${TASK_ROOT}/lint"
-          printf 'GOCACHE=%s\nGOMODCACHE=%s\nGOTMPDIR=%s\nGOLANGCI_LINT_CACHE=%s\nTMPDIR=%s\n' \
-            "${TASK_ROOT}/build" "${TASK_ROOT}/modules" "${TASK_ROOT}/tmp" \
-            "${TASK_ROOT}/lint" "${TASK_ROOT}/tmp" >>"${GITHUB_ENV}"
-      - name: Check out exact producer with complete history
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.sha }}
-          path: producer
           persist-credentials: false
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with:
+          go-version-file: .go-version
+      - run: scripts/check.sh
+      - name: Public API snapshot
+        run: scripts/check-api-compat.sh
+      - name: Architecture check
+        run: scripts/check-architecture.sh
+      - name: Provenance check
+        run: scripts/check-provenance.sh
+      - name: Fuzz smoke
+        run: |
+          while read -r package target; do
+            go test -run='^$' -fuzz="^${target}\$" -fuzztime=10000x -timeout=2m "$package" </dev/null
+          done <<'EOF'
+          ./integer FuzzParseAndArithmetic
+          ./rational FuzzParseRoundTrip
+          ./decimal FuzzParseContextAndRoundTrip
+          ./decimal FuzzJSONDecoding
+          ./decimal FuzzParseBarePointOracle
+          ./decimal FuzzSQLScan
+          ./bigfloat FuzzParse
+          ./encoding FuzzBinaryDecoders
+          EOF
+
+  secrets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
           fetch-depth: 0
-      - name: Check out reviewed tooling
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: faustbrian/go-library-tools
-          ref: d38bf31e7403501075442de9fde78f9479052996
-          path: verifier-tooling
           persist-credentials: false
-      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: '1.27.2'
-          cache: false
-      - name: Build development qualification tooling
-        timeout-minutes: 15
-        working-directory: verifier-tooling
-        run: go build -p 1 -trimpath -buildvcs=false -o "${GOTMPDIR}/golib" ./cmd/golib
-      - name: Run native security and bounded checks for all declared modules
-        timeout-minutes: 60
-        working-directory: producer
-        run: '"${GOTMPDIR}/golib" check --local --all'
-      - name: Remove task-owned qualification resources
-        if: always()
-        timeout-minutes: 5
+          go-version-file: .go-version
+      - name: gitleaks
         env:
-          TASK_ROOT: ${{ runner.temp }}/math-native-${{ github.run_id }}-${{ github.run_attempt }}
+          GOWORK: 'off'
+          BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event_name == 'push' && github.event.before || '' }}
         run: |
-          set -uo pipefail
-          cleanup_status=0
-          for target in "${TASK_ROOT}" "${GITHUB_WORKSPACE}/producer" "${GITHUB_WORKSPACE}/verifier-tooling"; do
-            if [[ -d "${target}" ]]; then
-              find "${target}" -type d -exec chmod u+w {} + || cleanup_status=1
-              find "${target}" -depth -delete || cleanup_status=1
-            fi
-          done
-          exit "${cleanup_status}"
+          # Scan only the new commits when the base is known and reachable;
+          # otherwise scan the full history.
+          range=()
+          if [[ -n "$BASE" && "$BASE" != 0000000000000000000000000000000000000000 ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            range=(--log-opts="$BASE..HEAD")
+          fi
+          go tool -modfile=tools/go.mod gitleaks git --config=.gitleaks.toml --redact --no-banner "${range[@]}" .
 
-  root-release-qualification:
-    name: Root release qualification
-    if: github.event_name == 'workflow_dispatch' && inputs.root_release_qualification
-    needs: [qualification-inputs, ci]
+  api:
+    # A pull request whose title marks a breaking change (for example
+    # "feat!: ...") skips the comparison, for a planned major version. The
+    # title is read when CI runs, so set it before pushing; editing it later
+    # takes effect on the next push.
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-24.04
-    timeout-minutes: 360
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with:
+          go-version-file: .go-version
+      - env:
+          API_BASE: ${{ github.event.pull_request.base.sha }}
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if [[ "$TITLE" =~ ^[a-z]+(\([^\)]*\))?!: ]]; then
+            echo "breaking change declared in the title; skipping the API comparison"
+            exit 0
+          fi
+          scripts/check.sh api
+
+  dependency-review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+        with:
+          fail-on-severity: low
+          license-check: true
+          vulnerability-check: true
+
+  codeql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
     permissions:
       contents: read
-    env:
-      GOENV: 'off'
-      GOWORK: 'off'
-      GOTOOLCHAIN: local
-      GOMAXPROCS: '2'
-      GOFLAGS: -p=1
-      GOPROXY: https://proxy.golang.org
-      GOSUMDB: sum.golang.org
-      GOPRIVATE: ''
-      GONOPROXY: ''
-      GONOSUMDB: ''
+      security-events: write
     steps:
-      - name: Initialize private qualification resources
-        env:
-          TASK_ROOT: ${{ runner.temp }}/math-root-${{ github.run_id }}-${{ github.run_attempt }}
-        run: |
-          set -euo pipefail
-          mkdir -p "${TASK_ROOT}/build" "${TASK_ROOT}/modules" "${TASK_ROOT}/tmp" "${TASK_ROOT}/lint" "${TASK_ROOT}/xdg"
-          printf 'GOCACHE=%s\nGOMODCACHE=%s\nGOTMPDIR=%s\nGOLANGCI_LINT_CACHE=%s\nTMPDIR=%s\nXDG_CACHE_HOME=%s\n' \
-            "${TASK_ROOT}/build" "${TASK_ROOT}/modules" "${TASK_ROOT}/tmp" \
-            "${TASK_ROOT}/lint" "${TASK_ROOT}/tmp" "${TASK_ROOT}/xdg" >>"${GITHUB_ENV}"
-      - name: Check out exact producer with complete history
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.sha }}
-          path: release-producer
           persist-credentials: false
-          fetch-depth: 0
-      - name: Check out reviewed tooling
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          repository: faustbrian/go-library-tools
-          ref: d38bf31e7403501075442de9fde78f9479052996
-          path: release-tooling
-          persist-credentials: false
-      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+          go-version-file: .go-version
+      - uses: github/codeql-action/init@2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2 # v4
         with:
-          go-version-file: release-producer/.go-version
-          cache: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: '24.21.0'
-          package-manager-cache: false
-      - name: Build exact source tooling without a release identity
-        timeout-minutes: 15
-        working-directory: release-tooling
-        run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = d38bf31e7403501075442de9fde78f9479052996
-          go build -p 1 -trimpath -buildvcs=false -o "${GOTMPDIR}/golib" ./cmd/golib
-          test "$("${GOTMPDIR}/golib" --version)" = dev
-      - name: Qualify the complete root release contract
-        timeout-minutes: 330
-        working-directory: release-producer
-        run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = "${GITHUB_SHA}"
-          git rev-parse HEAD 'HEAD^{tree}'
-          git -C ../release-tooling rev-parse HEAD 'HEAD^{tree}'
-          "${GOTMPDIR}/golib" repository check
-          "${GOTMPDIR}/golib" specification check
-          "${GOTMPDIR}/golib" release check --module .
-          "${GOTMPDIR}/golib" release dry-run --module .
-      - name: Retain native root release evidence
-        if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: root-release-qualification
-          path: release-producer/.verification
-          if-no-files-found: error
-          include-hidden-files: true
-          retention-days: 30
-      - name: Remove private qualification resources
-        if: always()
-        timeout-minutes: 5
-        env:
-          TASK_ROOT: ${{ runner.temp }}/math-root-${{ github.run_id }}-${{ github.run_attempt }}
-        run: |
-          set -uo pipefail
-          cleanup_status=0
-          for target in "${TASK_ROOT}" "${GITHUB_WORKSPACE}/release-producer" "${GITHUB_WORKSPACE}/release-tooling"; do
-            if [[ -d "${target}" ]]; then
-              find "${target}" -type d -exec chmod u+w {} + || cleanup_status=1
-              find "${target}" -depth -delete || cleanup_status=1
-            fi
-            test ! -e "${target}" || cleanup_status=1
-          done
-          exit "${cleanup_status}"
+          languages: go
+          build-mode: manual
+          queries: security-extended,security-and-quality
+      - run: scripts/check.sh build
+      - uses: github/codeql-action/analyze@2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2 # v4
 
+  # The branch ruleset requires this one check, so jobs can change without
+  # touching the ruleset. Skipped jobs (api and dependency-review outside pull
+  # requests) count as passing.
   required:
     name: Required
     if: always()
-    needs: [qualification-inputs, ci, root-release-qualification]
+    needs: [check, secrets, api, dependency-review, codeql]
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - name: Require shared workflow
-        env:
-          CI_RESULT: ${{ needs.ci.result }}
-          INPUT_RESULT: ${{ needs.qualification-inputs.result }}
-          ROOT_QUALIFICATION: ${{ inputs.root_release_qualification || false }}
-          QUALIFICATION_RESULT: ${{ needs.root-release-qualification.result }}
+      - env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
         run: |
-          set -euo pipefail
-          test "${INPUT_RESULT}" = success
-          test "${CI_RESULT}" = success
-          if [[ "${ROOT_QUALIFICATION}" == true ]]; then
-            test "${QUALIFICATION_RESULT}" = success
-          else
-            test "${QUALIFICATION_RESULT}" = skipped
-          fi
+          for result in $RESULTS; do
+            if [[ "$result" != success && "$result" != skipped ]]; then
+              echo "a required job finished as $result" >&2
+              exit 1
+            fi
+          done

@@ -15,9 +15,9 @@ It holds two kinds of comparison:
   `TestDecimalDifferentialAgainstAPDAndShopspring` checks go-math against that
   file.
 
-`make check`, `make ci` and the shared CI workflow run every module with
-`GOWORK=off`. There this module builds against the go-math release named in
-its `go.mod`; it checks the peers, not the checkout's go-math code. The root
+`scripts/check.sh` and CI build and test every module through a temporary
+`go.work`, so this module builds against the checkout's go-math code; its
+differential test checks the peers against the recorded results. The root
 module's differential test compares the checkout with the recorded results on
 every run. After a peer upgrade, review the change and regenerate the recorded
 results from the repository root:
