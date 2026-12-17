@@ -68,9 +68,7 @@ The GDA harness executes these exact records:
 | `rounding0.decTest` | 637 | 91 |
 | **Total** | **3,547** | **1,542** |
 
-Run the offline structural check with `golib specification check`. Use
-`golib specification check --online` to re-fetch all bounded authorities and
-verify the reviewed content digests.
+Run the offline digest check with `scripts/check-provenance.sh`.
 
 [RFC2119]: https://www.rfc-editor.org/rfc/rfc2119
 [RFC8174]: https://www.rfc-editor.org/rfc/rfc8174

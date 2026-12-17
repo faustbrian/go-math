@@ -2,14 +2,10 @@
 
 [Documentation index](README.md)
 
-`make check` and `make ci` run bounded local checks through the public pinned
-verifier; `make ci` also validates repository and cohesion contracts.
-`make check-full` explicitly selects full assurance, retaining architecture,
-provenance, conformance, race, coverage, configured fuzz budgets, mutation,
-consumer compatibility, benchmarks, API, docs, security and advisory NilAway
-as applicable. It is not a substitute for the selected release rehearsal.
-The existing native-security and root-release qualification jobs retain their
-separate reviewed source verifiers and are not ordinary development prerequisites.
+`scripts/check.sh` runs vet, race-enabled tests, glippy lint, govulncheck and
+gosec for every module, as CI does. CI also runs the apidiff comparison, the
+public API snapshot, architecture and provenance checks, and a fuzz smoke for
+every native fuzz target.
 
 The test suite includes algebraic laws, direct `math/big` comparisons,
 independent `apd` and `shopspring/decimal` comparisons, applicable General
@@ -43,6 +39,5 @@ conditions, traps, serialization, defensive limits, cancellation, or corpus
 skip classification. The exact evidence and gaps are machine-readable in
 [`maintained-peers.json`](../specification/maintained-peers.json).
 
-`golib specification check` validates the complete offline governance record.
-`golib specification check --online` additionally verifies every reviewed
-authority digest against its bounded HTTPS source.
+`scripts/check-provenance.sh` verifies the pinned authority files and their
+digests offline.

@@ -37,6 +37,6 @@ the same in both cases.
 The non-releasable `integration/postgres` test module round-trips
 `numeric(20,6)` values through pgx native and `database/sql`, including an
 over-limit rejection, against the published go-math release. Run it with
-`make -f verification/package.mk postgres` and `GOMATH_TEST_DATABASE_URL` set
+`(cd integration/postgres && go test -count=1 ./...)` and `GOMATH_TEST_DATABASE_URL` set
 to a disposable database.
 

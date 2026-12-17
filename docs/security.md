@@ -81,12 +81,7 @@ claimed to be preemptible.
 
 ## Release and verification boundary
 
-The false-default `root_release_qualification` workflow selection runs the
-complete root release dry-run with immutable source-built development tooling
-at `c799f67c5f4ac074e24a0172fb41a96cce9dad8e`. It also requires ordinary CI;
-it is separate from both stable `release_dry_run` and the diagnostic-only
-`native_security_qualification`. Combined selections are refused. This route
-does not publish a release or claim a public tooling version.
+CI does not publish a release.
 
 The four decimal equivalents at source `0fdbdd89ba6507fb140038a85888dd47576f3d43`
 were independently reviewed by `cl_report` on 2026-10-06 for the bounded public
